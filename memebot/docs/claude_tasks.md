@@ -25,6 +25,15 @@ Leggi prima `CLAUDE.md` (in questa cartella `memebot/`). Le regole sotto valgono
 
 ---
 
+## Lavagna (18/11/2026) — coordinamento sessioni
+Branch di integrazione: `claude/dazzling-gauss-4kdi6f`. Prima di iniziare un compito, guarda qui chi lo ha preso.
+- 13 (`bug-hunt-2`): **unito** nel branch di integrazione, 21 test verdi. Restano solo sul server: feature E dalla fine, unità di `currentHolding`.
+- Test rossi (`test_v85s_smart`, `test_v85h_liq`, `test_v85d`, `test_v7`, `test_narr`) + `tests/run_all.sh`: **in corso** (sessione integrazione).
+- 16a filtri per fase (shadow): **in corso** (sessione integrazione).
+- 16b clima di mercato (shadow): **in corso** (sessione integrazione).
+- **Liberi per un'altra sessione:** 16c profili paralleli in shadow, poi 16d validazione fuori campione (serve `data-snapshot`).
+- I test sono script: lanciali uno per processo su una copia in /tmp (`pytest tests` insieme dà falsi errori).
+
 ## Stato compiti precedenti
 - 1, 2, 3: chiusi. 4 (prezzo in uscita): coperto in gran parte da v8.5h (`LIQ_CRASH_ZERO`, `PRICE_SPIKE_MULT`, `PNL_IMPLAUSIBLE_PCT`): verifica solo che non restino −100 falsi. 5 (backtest SL/TP dinamici): **annullato**, Mark ha già dimostrato che non danno guadagno.
 - Codice di riferimento: v8.7 + tag Discord (vedi `CHANGES.md`, ultime voci). Lavora sull'ultimo `main`.
